@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-black/5">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="font-display text-[22px] text-plum">WaElijah Beauty</Link>
+        <Link href="/" className="font-display text-[22px] text-plum">WaElijah Beauty Shop & Salon</Link>
         <nav className="hidden md:flex gap-8 text-sm text-charcoal/80">
           <a href="#services">Services</a>
           <a href="#shop">Shop</a>

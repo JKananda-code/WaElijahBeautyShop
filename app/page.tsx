@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import CartDrawer from "@/components/CartDrawer";
 import ServiceGrid from "@/components/ServiceGrid";
 import ProductGrid from "@/components/ProductGrid";
+import Image from "next/image";
 export default function Page() {
   return (
     <main>
@@ -19,7 +20,7 @@ export default function Page() {
           <p className="text-xs text-neutral-500 mt-3">WhatsApp: +254 7XX XXX XXX · Mon–Sat 9am–7pm</p>
         </div>
         <div className="rounded-[2rem] overflow-hidden shadow-xl aspect-[4/5] bg-neutral-200">
-          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900" className="w-full h-full object-cover" alt="Elegant hair styling" />
+          <Image src="/images/number16.jpeg" className="w-full h-full object-cover" alt="Elegant hair styling" width={1000} height={1000} />
         </div>
       </section>
       <ServiceGrid />
@@ -27,10 +28,10 @@ export default function Page() {
       <section id="gallery" className="max-w-6xl mx-auto px-6 py-20">
         <h2 className="font-display text-4xl text-plum mb-6">The WaElijah Look</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600" className="rounded-2xl aspect-[3/4] object-cover" alt="" />
-          <img src="https://images.unsplash.com/photo-1531123414780-f74242c2b052?w=600" className="rounded-2xl aspect-[3/4] object-cover" alt="" />
-          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" className="rounded-2xl aspect-[3/4] object-cover" alt="" />
-          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600" className="rounded-2xl aspect-[3/4] object-cover" alt="" />
+          <Image src="/images/WANJIKU-1.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 1" width={700} height={600} />
+          <Image src="/images/WANJIKU-2.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 2" width={700} height={600} />
+          <Image src="/images/WANJIKU-3.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 3" width={700} height={600} />
+          <Image src="/images/WANJIKU-4.jpeg" className="rounded-2xl aspect-3/4object-cover" alt="Image 4" width={700} height={600} />
         </div>
       </section>
       <section id="book" className="bg-white border-y border-black/5">
@@ -41,7 +42,7 @@ export default function Page() {
             <ul className="mt-6 text-sm text-neutral-700 space-y-1">
               <li>• M-Pesa Till: 5XXXXX</li>
               <li>• 50% deposit to secure bridal</li>
-              <li>• Westlands / CBD house calls available</li>
+              <li>• House calls available</li>
             </ul>
           </div>
           <form className="bg-cream rounded-2xl p-6 border border-black/5 space-y-3">
