@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import CartDrawer from "@/components/CartDrawer";
 import ServiceGrid from "@/components/ServiceGrid";
 import ProductGrid from "@/components/ProductGrid";
+import BookingForm from "@/components/BookingForm";
 import Image from "next/image";
 export default function Page() {
   return (
@@ -12,26 +13,26 @@ export default function Page() {
         <div>
           <p className="text-rose uppercase tracking-widest text-xs mb-3">Nairobi, Kenya</p>
           <h1 className="font-display text-5xl md:text-6xl text-plum leading-tight">Elegant Hair,<br/>Radiant Beauty</h1>
-          <p className="mt-4 text-neutral-700 max-w-md">WaElijah Beauty Shop – luxury braids, wigs & bridal styling, plus a curated cosmetics boutique. M-Pesa welcome.</p>
+          <p className="mt-4 text-neutral-700 max-w-md">Wa-Elijah Beauty Shop & Saloon – luxury braids, wigs & bridal styling, plus a curated cosmetics boutique. M-Pesa welcome.</p>
           <div className="mt-6 flex gap-3">
             <a href="#book" className="bg-plum text-white px-5 py-3 rounded-full">Book Appointment</a>
             <a href="#shop" className="border border-plum text-plum px-5 py-3 rounded-full">Shop Cosmetics</a>
           </div>
-          <p className="text-xs text-neutral-500 mt-3">WhatsApp: +254 7XX XXX XXX · Mon–Sat 9am–7pm</p>
+          <p className="text-xs text-neutral-500 mt-3">WhatsApp: +254 721 923 921 · Mon–Sat 9am–7pm</p>
         </div>
-        <div className="rounded-[2rem] overflow-hidden shadow-xl aspect-[4/5] bg-neutral-200">
-          <Image src="/images/number16.jpeg" className="w-full h-full object-cover" alt="Elegant hair styling" width={1000} height={1000} />
+        <div className="rounded-4x1 overflow-hidden shadow-xl aspect-4/5 bg-neutral-200">
+          <Image src="/images/WANJIKU-1.jpeg" className="w-full h-full object-cover" alt="Elegant hair s Imagetyling" width={600} height={700}    />
         </div>
       </section>
       <ServiceGrid />
       <ProductGrid />
       <section id="gallery" className="max-w-6xl mx-auto px-6 py-20">
-        <h2 className="font-display text-4xl text-plum mb-6">The WaElijah Look</h2>
+        <h2 className="font-display text-4xl text-plum mb-6">The Wa-Elijah Look</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          <Image src="/images/WANJIKU-1.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 1" width={700} height={600} />
-          <Image src="/images/WANJIKU-2.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 2" width={700} height={600} />
-          <Image src="/images/WANJIKU-3.jpeg" className="rounded-2xl aspect-3/4 object-cover" alt="Image 3" width={700} height={600} />
-          <Image src="/images/WANJIKU-4.jpeg" className="rounded-2xl aspect-3/4object-cover" alt="Image 4" width={700} height={600} />
+          <Image src="/images/WANJIKU-1.jpeg" alt="Image 1" width={600} height={700} />
+          <Image src="/images/WANJIKU-2.jpeg" alt="Image 2" width={600} height={700} />
+          <Image src="/images/WANJIKU-3.jpeg" alt="Image 3" width={600} height={700} />
+          <Image src="/images/WANJIKU-4.jpeg" alt="Image 4" width={600} height={700} />
         </div>
       </section>
       <section id="book" className="bg-white border-y border-black/5">
@@ -45,26 +46,13 @@ export default function Page() {
               <li>• House calls available</li>
             </ul>
           </div>
-          <form className="bg-cream rounded-2xl p-6 border border-black/5 space-y-3">
-            <input required placeholder="Full name" className="w-full rounded-xl border border-black/10 px-3 py-2 bg-white" />
-            <input required placeholder="WhatsApp / Phone" className="w-full rounded-xl border border-black/10 px-3 py-2 bg-white" />
-            <select className="w-full rounded-xl border border-black/10 px-3 py-2 bg-white">
-              <option>Knotless Braids – KSh 3,500+</option>
-              <option>Wig Installation – KSh 2,500+</option>
-              <option>Silk Press – KSh 2,800+</option>
-              <option>Bridal Styling – KSh 12,000+</option>
-              <option>Natural Hair Care – KSh 2,500+</option>
-              <option>Sew-in Weave – KSh 4,000+</option>
-            </select>
-            <input type="date" className="w-full rounded-xl border border-black/10 px-3 py-2 bg-white" />
-            <button className="w-full bg-plum text-white rounded-full py-3">Send via WhatsApp</button>
-          </form>
+          <BookingForm />
         </div>
       </section>
       <footer id="contact" className="max-w-6xl mx-auto px-6 py-16 text-sm text-neutral-600">
         <div className="flex flex-wrap justify-between gap-8">
           <div><div className="font-display text-2xl text-plum mb-2">WaElijah Beauty Shop</div><p>Nairobi, Kenya<br/>Mon–Sat 9am–7pm</p></div>
-          <div><div className="font-semibold mb-1">Book</div>WhatsApp +254 7XX XXX XXX<br/>info@waelijahbeautyshop.com</div>
+          <div><div className="font-semibold mb-1">Book</div>WhatsApp +254 721 923 921<br/>info@waelijahbeautyshop.com</div>
           <div><div className="font-semibold mb-1">Pay</div>M-Pesa Till · Card · Cash<br/>Countrywide delivery</div>
         </div>
         <p className="mt-8 text-xs">© 2026 WaElijah Beauty Shop · WaElijahBeautyShop.com</p>

@@ -353,7 +353,7 @@ function Page() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$wa$2d$elijah$2d$Beautyshop$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$wa$2d$elijah$2d$Beautyshop$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "text-rose uppercase tracking-widest text-xs mb-3",
+                                className: "text-red uppercase tracking-widest text-xs mb-3",
                                 children: "Nairobi, Kenya"
                             }, void 0, false, {
                                 fileName: "[project]/wa-elijah-Beautyshop/app/page.tsx",
@@ -572,7 +572,7 @@ function Page() {
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$wa$2d$elijah$2d$Beautyshop$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                            children: "• Westlands / CBD house calls available"
+                                            children: "• House calls available"
                                         }, void 0, false, {
                                             fileName: "[project]/wa-elijah-Beautyshop/app/page.tsx",
                                             lineNumber: 45,

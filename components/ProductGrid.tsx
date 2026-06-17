@@ -2,6 +2,7 @@
 import { products } from "@/lib/data";
 import { useCart } from "@/lib/cart";
 import { useState } from "react";
+import Link from "next/link";
 const cats = ["all","haircare","makeup","bundles","tools"] as const;
 export default function ProductGrid() {
   const [cat, setCat] = useState<typeof cats[number]>("all");
@@ -21,9 +22,9 @@ export default function ProductGrid() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {list.map(p => (
             <div key={p.id} className="rounded-2xl overflow-hidden border border-black/5 bg-cream">
-              <img src={p.image} alt={p.name} className="h-56 w-full object-cover" />
+              <Link href={`/shop/${p.slug || p.id}`}><img src={p.image} alt={p.name} className="h-56 w-full object-cover" /></Link>
               <div className="p-4">
-                <div className="font-medium">{p.name}</div>
+                <Link href={`/shop/${p.slug || p.id}`} className="font-medium hover:underline">{p.name}</Link>
                 <div className="text-sm text-neutral-600">{p.description}</div>
                 <div className="flex justify-between items-center mt-3">
                   <span className="font-semibold">KSh {p.price.toLocaleString()}</span>
